@@ -28,30 +28,12 @@
 
 ### <img src="https://cdn.jsdelivr.net/gh/Tarikul-Islam-Anik/Animated-Fluent-Emojis/Emojis/Travel%20and%20places/Rocket.png" width="26" /> Featured projects
 
-<table>
-  <tr>
-    <td width="120" align="center">
-      <img src="https://raw.githubusercontent.com/MrKaito333/Opal-Launcher-Updater/HEAD/opal.png" width="96" alt="Opal Launcher" />
-    </td>
-    <td>
-      <b>Opal Launcher</b><br/>
-      A unified, feature-rich home for your entire video game library.<br/>
-      <sub>Electron · React · TypeScript · Windows, macOS &amp; Linux</sub><br/><br/>
-      <a href="https://github.com/MrKaito333/Opal-Launcher-Updater/releases/latest"><img src="https://img.shields.io/github/v/release/MrKaito333/Opal-Launcher-Updater?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e" alt="Download" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="120" align="center">
-      <img src="https://raw.githubusercontent.com/MrKaito333/qbittorrent-midnight-purple/main/assets/screenshot.png" width="110" alt="Midnight Purple qBittorrent theme" />
-    </td>
-    <td>
-      <a href="https://github.com/MrKaito333/qbittorrent-midnight-purple"><b>Midnight Purple</b></a><br/>
-      A modern, minimal dark theme for qBittorrent 5 with a purple accent.<br/>
-      <sub>Qt stylesheet · one-file .qbtheme · Windows, Linux &amp; macOS</sub><br/><br/>
-      <a href="https://github.com/MrKaito333/qbittorrent-midnight-purple/releases/latest"><img src="https://img.shields.io/github/v/release/MrKaito333/qbittorrent-midnight-purple?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e" alt="Download" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/MrKaito333/Opal-Launcher-Updater/releases/latest"><img src="./assets/card-opal.svg" width="100%" alt="Opal Launcher: a unified, feature-rich home for your entire video game library. Click to download." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MrKaito333/qbittorrent-midnight-purple"><img src="./assets/card-midnight-purple.svg" width="100%" alt="Midnight Purple: a modern, minimal dark theme for qBittorrent 5. Click to view." /></a>
+</p>
 
 ### <img src="https://cdn.jsdelivr.net/gh/Tarikul-Islam-Anik/Animated-Fluent-Emojis/Emojis/Objects/Bar%20Chart.png" width="26" /> Stats
 
