@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d399b"/><stop offset="1" stop-color="#b39ddb"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="399" height="194" rx="10" fill="#0d0d0e" stroke="#1d1730"/>
+<text x="25" y="38" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:17px;font-weight:600" fill="#b39ddb">Most used languages</text>
+<clipPath id="c"><rect x="25" y="58" width="350" height="10" rx="5"/></clipPath><g clip-path="url(#c)"><rect x="25.0" y="58" width="307.6" height="10" fill="#3178c6"/><rect x="332.1" y="58" width="10.3" height="10" fill="#c6538c"/><rect x="341.9" y="58" width="10.0" height="10" fill="#dea584"/><rect x="351.4" y="58" width="9.3" height="10" fill="#3572A5"/><rect x="360.2" y="58" width="8.2" height="10" fill="#f1e05a"/><rect x="368.0" y="58" width="7.5" height="10" fill="#663399"/></g><circle cx="30" cy="95" r="5" fill="#3178c6"/><text x="42" y="100" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">TypeScript <tspan fill="#8c8c95">87.3%</tspan></text>
+<circle cx="210" cy="95" r="5" fill="#c6538c"/><text x="222" y="100" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">SCSS <tspan fill="#8c8c95">2.8%</tspan></text>
+<circle cx="30" cy="123" r="5" fill="#dea584"/><text x="42" y="128" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">Rust <tspan fill="#8c8c95">2.7%</tspan></text>
+<circle cx="210" cy="123" r="5" fill="#3572A5"/><text x="222" y="128" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">Python <tspan fill="#8c8c95">2.5%</tspan></text>
+<circle cx="30" cy="151" r="5" fill="#f1e05a"/><text x="42" y="156" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">JavaScript <tspan fill="#8c8c95">2.2%</tspan></text>
+<circle cx="210" cy="151" r="5" fill="#663399"/><text x="222" y="156" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:13px" fill="#e6e6ea">CSS <tspan fill="#8c8c95">2.0%</tspan></text>
+</svg>
