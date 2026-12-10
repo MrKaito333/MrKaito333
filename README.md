@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:120a1f,50:3e1c6c,100:7e57c2&height=210&section=header&text=HypnoZilla&fontColor=ffffff&fontSize=64&fontAlignY=38&animation=fadeIn&desc=TypeScript%20developer%20%C2%B7%20apps%2C%20launchers%20%26%20web&descSize=18&descAlignY=60" width="100%" alt="HypnoZilla" />
+  <img src="./assets/header.svg" width="100%" alt="HypnoZilla" />
 </p>
 
 <p align="center">
@@ -66,5 +66,5 @@
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7e57c2,50:3e1c6c,100:120a1f&height=120&section=footer" width="100%" alt="" />
+  <img src="./assets/footer.svg" width="100%" alt="" />
 </p>
