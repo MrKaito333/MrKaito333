@@ -3,17 +3,6 @@
   <img src="./assets/header.svg" width="100%" alt="HypnoZilla" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/MrKaito333">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1400&color=B39DDB&center=true&vCenter=true&width=640&lines=Building+desktop+apps+with+Electron+%2B+React;Shipping+web+apps+with+React%2C+Vite+%26+Tailwind;APIs+on+Fastify+and+Cloudflare+Workers;Daily+driver%3A+Linux+%C2%B7+Bazzite+%2B+KDE+Plasma" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MrKaito333&label=profile%20views&color=7e57c2&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/MrKaito333?style=flat-square&color=7e57c2&labelColor=0d0d0e" alt="Followers" />
-</p>
-
 ---
 
 ### <img src="https://cdn.jsdelivr.net/gh/Tarikul-Islam-Anik/Animated-Fluent-Emojis/Emojis/Hand%20gestures/Waving%20Hand.png" width="26" /> About me
@@ -37,7 +26,7 @@
   <img src="https://img.shields.io/badge/Linux-0d0d0e?style=for-the-badge&logo=linux&logoColor=FCC624" />
 </p>
 
-### <img src="https://cdn.jsdelivr.net/gh/Tarikul-Islam-Anik/Animated-Fluent-Emojis/Emojis/Travel%20and%20places/Rocket.png" width="26" /> Featured project
+### <img src="https://cdn.jsdelivr.net/gh/Tarikul-Islam-Anik/Animated-Fluent-Emojis/Emojis/Travel%20and%20places/Rocket.png" width="26" /> Featured projects
 
 <table>
   <tr>
@@ -49,6 +38,17 @@
       A unified, feature-rich home for your entire video game library.<br/>
       <sub>Electron · React · TypeScript · Windows, macOS &amp; Linux</sub><br/><br/>
       <a href="https://github.com/MrKaito333/Opal-Launcher-Updater/releases/latest"><img src="https://img.shields.io/github/v/release/MrKaito333/Opal-Launcher-Updater?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e" alt="Download" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center">
+      <img src="https://raw.githubusercontent.com/MrKaito333/qbittorrent-midnight-purple/main/assets/screenshot.png" width="110" alt="Midnight Purple qBittorrent theme" />
+    </td>
+    <td>
+      <a href="https://github.com/MrKaito333/qbittorrent-midnight-purple"><b>Midnight Purple</b></a><br/>
+      A modern, minimal dark theme for qBittorrent 5 with a purple accent.<br/>
+      <sub>Qt stylesheet · one-file .qbtheme · Windows, Linux &amp; macOS</sub><br/><br/>
+      <a href="https://github.com/MrKaito333/qbittorrent-midnight-purple/releases/latest"><img src="https://img.shields.io/github/v/release/MrKaito333/qbittorrent-midnight-purple?style=flat-square&label=download&color=7e57c2&labelColor=0d0d0e" alt="Download" /></a>
     </td>
   </tr>
 </table>
