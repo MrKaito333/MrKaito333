@@ -18,7 +18,7 @@
   <rect width="1200" height="240" fill="url(#glow)"/>
   <path class="w1" d="M0 190 C 200 150 400 230 600 190 S 1000 150 1320 190 L 1320 240 L 0 240 Z" fill="#7e57c2" opacity="0.22"/>
   <path class="w2" d="M0 210 C 180 180 420 250 640 205 S 1050 180 1320 212 L 1320 240 L 0 240 Z" fill="#9575cd" opacity="0.18"/>
-  <text class="t" x="600" y="112" text-anchor="middle" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:64px;font-weight:700;letter-spacing:1px" fill="url(#tx)">HypnoZilla</text>
+  <text class="t" x="600" y="112" text-anchor="middle" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:64px;font-weight:700;letter-spacing:1px" fill="url(#tx)">Kaito</text>
   <text class="s" x="600" y="150" text-anchor="middle" style="font-family:'Segoe UI',Inter,Ubuntu,'Helvetica Neue',sans-serif;font-size:18px;letter-spacing:3px" fill="#b39ddb">TYPESCRIPT DEVELOPER · APPS, LAUNCHERS &amp; WEB</text>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="239" rx="16" fill="none" stroke="#2a2140"/>
